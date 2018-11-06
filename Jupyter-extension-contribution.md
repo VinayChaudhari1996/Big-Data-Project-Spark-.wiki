@@ -1,4 +1,4 @@
-# How to install nbextension ?
+# How to install `nbextension`?
 
 step 1) 
 
