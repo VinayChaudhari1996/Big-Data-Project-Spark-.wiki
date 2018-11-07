@@ -9,10 +9,10 @@ step 2)
 
 ## jupyter contrib nbextension install --user
 
-step 3)
+For enable :
 
 ## jupyter nbextension enable codefolding/main
 
-step 4)
+For disable :
 
 ## jupyter nbextension disable codefolding/main
